@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 129.99,
+    "stock": 42,
+    "description": "Noise-cancelling over-ear headphones with 30-hour battery."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 199.0,
+    "stock": 18,
+    "description": "Fitness tracking, heart-rate monitor, and notifications."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 89.5,
+    "stock": 75,
+    "description": "Lightweight cushioned shoes for daily runners."
+  },
+  {
+    "id": 4,
+    "name": "Coffee Maker",
+    "category": "Home",
+    "price": 59.99,
+    "stock": 30,
+    "description": "12-cup programmable drip coffee maker."
+  },
+  {
+    "id": 5,
+    "name": "Backpack",
+    "category": "Accessories",
+    "price": 45.0,
+    "stock": 120,
+    "description": "Water-resistant 25L backpack with laptop sleeve."
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 39.99,
+    "stock": 60,
+    "description": "Portable waterproof speaker with 12-hour playback."
+  }
+]
